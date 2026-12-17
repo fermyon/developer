@@ -22,6 +22,8 @@ The .NET ecosystem has long had support for browser-side WebAssembly via the [Bl
 
 An experiment for WASI support in dotnet [.NET WASI SDK](https://github.com/SteveSandersonMS/dotnet-wasi-sdk) exists, on top of which Fermyon created an [Spin SDK for dotnet](https://github.com/spinframework/spin-dotnet-sdk). These can be used to try out Spin and C# using dotnet 8.
 
+[NetWasm](https://github.com/zion-sati/NetWasm) compiles C# ahead of time to WASI 0.3 components with an MSBuild SDK. Its `netwasm-serverless` template builds an HTTP component that runs with `spin up`, and its [HTTP services guide](https://github.com/zion-sati/NetWasm/blob/main/docs/http-services.md#run-and-host-it) has the Spin manifest. The compiler is under the NetWasm Community License, free for individuals, non-commercial open-source work, and small and medium-sized businesses.
+
 ## Pros and Cons
 
 Things we like:
